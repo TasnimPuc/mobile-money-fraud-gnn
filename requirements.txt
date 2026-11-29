@@ -1,0 +1,13 @@
+torch
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+networkx
+matplotlib
+kagglehub
+huggingface_hub>=1.3,<2.0
+streamlit
+google-cloud-storage   # optional cache / checkpoint backup
+ipython

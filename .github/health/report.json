@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/mobile-money-fraud-gnn",
     "url": "https://github.com/TasnimPuc/mobile-money-fraud-gnn",
-    "generated": "2026-11-30T04:42Z",
+    "generated": "2026-12-07T04:41Z",
     "window_days": 90,
     "description": "Fraud and mule-ring detection on mobile-money transaction graphs (PaySim, 6.3M txns): directed GraphSAGE vs LightGBM, time-based split, ring clustering.",
     "topics": [
@@ -25,10 +25,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-29T14:04:22Z",
-    "pushed": "2026-11-29T14:05:53Z",
-    "days_since_push": 0.61,
-    "commits_window": 2,
-    "commits_year": 2,
+    "pushed": "2026-11-30T04:42:51Z",
+    "days_since_push": 7.0,
+    "commits_window": 3,
+    "commits_year": 3,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -59,7 +59,7 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 2,
-    "ci_runs": 2,
+    "ci_runs": 3,
     "ci_success_rate": 1.0,
     "releases": 0,
     "last_release": null,
@@ -68,11 +68,11 @@
     "api_calls": 21
   },
   "health": {
-    "score": 50,
+    "score": 52,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 16.5,
+        "score": 17.5,
         "max": 25
       },
       "community": {
